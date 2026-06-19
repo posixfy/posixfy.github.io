@@ -46,6 +46,10 @@ docker pull ghcr.io/posixfy/posixfy-bridge:latest
 docker pull ghcr.io/posixfy/posixfy-cloud:latest
 ```
 
+## Documentation
+
+- [Logging & Troubleshooting](./logging) — how to view logs across the stack, request tracing, and fixes for common issues (1970 timestamps, reappearing `.DS_Store`).
+
 ## License
 
 All Posixfy projects are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
